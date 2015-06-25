@@ -1,6 +1,8 @@
-Welcome to the FrenchBillards.Droid wiki!
+Licence GPL v2
 
-In this repository, you do not have a simulation projet.
+This is a student projet. (2015)
+
+We do not add a simulation subprojet.
 
 
 ***
